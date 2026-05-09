@@ -1,0 +1,4 @@
+interface:
+  display_name: "R Research"
+  short_description: "R research analysis workflows"
+  default_prompt: "Use $r-research to analyze an experimental dataset in R and produce reproducible statistical results."
